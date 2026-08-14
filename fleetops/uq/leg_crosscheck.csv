@@ -1,0 +1,14 @@
+# leg_crosscheck.csv - EV leg energy, roadload (product path: ProfileLibrary.leg_energy, tiled requested trace, CLASS8_EV UNCALIBRATED preset) vs FASTSim 2.1.5 (Demo A EV mirror, same tiled cycle; net battery kWh, init_soc=0.9)
+# legs: every distinct (profile, distance) actually driven on the representative depot-only ev20 smart_baseline day
+# delta_pct = (roadload - fastsim)/fastsim*100 on the requested trace; *_achieved columns re-run roadload on FASTSim's achieved mps (Demo A method)
+# max |delta_pct| = 43.2814, median |delta_pct| = 5.11936 (over 9 legs)
+profile,distance_mi,times_driven,roadload_kwh,fastsim_kwh,delta_pct,roadload_kwh_achieved,delta_pct_achieved,roadload_dist_mi,fastsim_dist_ach_mi,max_trace_miss_mps,cycle_steps_s
+baltimore_parcel_delivery,32,24,119.4970798,83.40026543,43.28141423,117.9131577,41.38223309,32.00280532,31.75184895,4.665374906,5939
+drayage_composite,8,112,26.00648479,21.1009992,23.24764597,25.96853631,23.0678039,8.003971146,7.999893036,1.102444706,3756
+hhddt_cruise,20.72,5,47.44608519,45.14042925,5.107740397,47.44372204,5.102505278,20.72657217,20.73044208,0.2091341722,1502
+hhddt_cruise,20.73,4,47.50203444,45.1929036,5.10949872,47.49967128,5.104269678,20.74232217,20.74619545,0.2091341722,1503
+hhddt_cruise,20.74,32,47.50203444,45.1929036,5.10949872,47.49967128,5.104269678,20.74232217,20.74619545,0.2091341722,1503
+hhddt_cruise,20.75,9,47.56189504,45.24892771,5.111651143,47.55953189,5.106428576,20.75813051,20.76200717,0.2091341722,1504
+hhddt_cruise,21.24,22,48.95242023,46.56799718,5.120304071,48.95005708,5.115229436,21.24414161,21.24812218,0.2091341722,1534
+hhddt_cruise,21.25,28,48.99035074,46.60449733,5.119363028,48.98798758,5.114292368,21.26061383,21.26459793,0.2091341722,1535
+hhddt_cruise,45,18,99.58802133,93.78523866,6.187309174,99.58329593,6.182270632,45.00665543,45.01515442,0.2091341722,3664

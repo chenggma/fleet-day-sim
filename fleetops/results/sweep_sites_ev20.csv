@@ -1,0 +1,7 @@
+# REPRESENTATIVE scenario; roadload presets UNCALIBRATED; tariff energy values REAL-TRANSCRIBED (SCE Schedule TOU-EV-9, Advice 5829-E, eff 2026-06-01); diesel price REAL-EIA $6.471/gal (CA on-highway, week of 2026-07-20)
+scenario,site_id,site_location,n_plugs,completion_rate,n_late,n_stranded_or_returned,total_cost_usd_day_proxy,queue_wait_min_total,delta_completion_pp,delta_late,delta_cost_usd_day,delta_queue_wait_min
+baseline_depot_only,,,,0.8571,0,12,1549.19,632.4,0.0,0,0.0,0.0
+baseline+AFDC_347225,AFDC_347225,PORT_LB,26,1.0,37,0,3397.11,266.4,14.29,37,1847.92,-366.0
+baseline+AFDC_347220,AFDC_347220,WH_GARDENA_15,12,0.8571,0,12,1549.19,632.4,0.0,0,0.0,0.0
+baseline+AFDC_347229,AFDC_347229,WH_VERNON_32,5,0.9231,16,8,2266.22,632.4,6.59,16,717.03,0.0
+baseline+AFDC_445974,AFDC_445974,WH_I710_COMMERCE,14,0.8846,10,7,2344.28,889.5,2.75,10,795.09,257.2

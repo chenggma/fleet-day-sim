@@ -1,0 +1,12 @@
+{
+ "notes": "DEPOT-ONLY scenario (default): chargers only at the fleet depot - the realistic drayage status quo. Plug count and kW are ASSUMED.",
+ "sites": [
+  {
+   "kw_per_plug": 150.0,
+   "location": "DEPOT_CARSON",
+   "n_plugs": 4,
+   "site_id": "DEPOT_CARSON_YARD",
+   "status": "ASSUMED depot buildout"
+  }
+ ]
+}

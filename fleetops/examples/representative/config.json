@@ -1,0 +1,25 @@
+{
+ "assumed": {
+  "afdc_kw_per_plug": 240.0,
+  "battery_kwh": 565.0,
+  "charger_efficiency": 0.9,
+  "depot_chargers": "4 x 150 kW",
+  "diesel_usd_per_gal_fallback": 5.0,
+  "pack_charge_limit_kw": 350.0,
+  "reserve_soc_frac": 0.15,
+  "target_soc_frac": 0.9
+ },
+ "day_type": "weekday",
+ "label": "REPRESENTATIVE",
+ "notes": [
+  "20 trucks, 3-5 port-to-warehouse round trips/day, windows within 05:00-19:00, one-way distances 15-45 mi.",
+  "I-710 freeway legs (PORT_LB <-> WH_I710_COMMERCE) use travel time by departure hour from demos/demo_c_pems/results/corridor_energy.csv (official Caltrans PeMS D7, June 2-4 2026, averaged per hour and direction).",
+  "Profile mapping: port legs -> drayage_composite, delivery legs -> baltimore_parcel_delivery, highway legs -> hhddt_cruise (Demo B normalized real cycles).",
+  "Non-freeway leg durations = distance / mean moving speed of the mapped cycle (computed by make_representative.py).",
+  "roadload presets are UNCALIBRATED; energy magnitudes are typical, not telemetry-backed.",
+  "charge_policy default is naive_greedy - the intentionally-simple baseline an optimizer should beat (charge immediately when the next leg would land below reserve, no TOU awareness); smart_baseline is the deterministic rule-based HEURISTIC bracket (see fleetops/engine.py).",
+  "diesel price is NOT assumed here: runs read it from fleetops/data/diesel_price_ca_eia.json (REAL-EIA, CA on-highway weekly retail, with as_of week); diesel_usd_per_gal_fallback below applies only if that file is absent (old ASSUMED $5.00/gal)."
+ ],
+ "season": "summer",
+ "seed": 42
+}

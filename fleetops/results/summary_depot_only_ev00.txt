@@ -1,0 +1,9 @@
+FLEET DAY SUMMARY (REPRESENTATIVE scenario; roadload presets UNCALIBRATED)
+trucks: 20 (0 EV) | tasks: 182 | completed: 182 (100.0%) | late: 0
+battery kWh driven: 0.0 | recharged: 0.0 | grid kWh: 0.0 | diesel gal: 879.14
+TOU energy cost: $0.00/day (no charging)
+demand charge: $0.00/month (facilities-related, monthly max kW; REAL-TRANSCRIBED)
+diesel cost: $5688.89/day at diesel $6.47/gal (EIA CA on-highway, week of 2026-07-20) [REAL-EIA]
+charger queue wait: 0.0 min total, 0.0 min worst truck
+tariff: SCE TOU-EV-9 [REAL-TRANSCRIBED (SCE Schedule TOU-EV-9, Advice 5829-E, eff 2026-06-01)]
+charger efficiency 90% and SOC policy (reserve 15%, target 90%) are ASSUMED.

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+.venv/
+demos/**/.venv/
+
+# SCE tariff PDFs: their own provenance records say "not redistributed beyond
+# this repo", and the fact sheet is marked SCE-copyrighted. The transcription
+# they support (tariff_sce_tou_ev_9.json, with per-value page citations) is
+# what the code reads and is what ships. See DATA.md.
+fleetops/data/*.pdf

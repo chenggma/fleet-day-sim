@@ -1,0 +1,12 @@
+{
+  "usd_per_gal": 6.471,
+  "as_of": "2026-07-20",
+  "status": "REAL-EIA",
+  "series_id": "EMD_EPD2D_PTE_SCA_DPG",
+  "series_name": "Weekly California No 2 Diesel Retail Prices (Dollars per Gallon)",
+  "survey": "EIA Weekly Retail On-Highway Diesel Prices (gasdieselupdate), California; weekly price dated by the Monday survey date",
+  "source": "https://www.eia.gov/dnav/pet/hist_xls/EMD_EPD2D_PTE_SCA_DPGw.xls",
+  "source_sha256": "175074c7d3046a47a7cc9b281ff2b53357b8608df1f3492a1c0c21e8c51a9be9",
+  "retrieved": "2026-07-25",
+  "fallback_note": "If this file is absent or unreadable, fleetops falls back to the old ASSUMED $5.00/gal (SimConfig default) and labels outputs ASSUMED."
+}

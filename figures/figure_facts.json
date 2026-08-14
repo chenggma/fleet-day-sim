@@ -1,0 +1,28 @@
+{
+  "band": {
+    "Completion": {
+      "anchor": 100.0,
+      "p10": 100.0,
+      "p50": 100.0,
+      "p90": 100.0
+    },
+    "Fleet-day cost": {
+      "anchor": 3744.42,
+      "p10": 2538.9306009,
+      "p50": 3290.7123925,
+      "p90": 4175.3765391
+    },
+    "Grid energy": {
+      "anchor": 13774.8,
+      "p10": 11567.413452,
+      "p50": 13458.99472,
+      "p90": 15954.004642
+    }
+  },
+  "fastsim_crosscheck": {
+    "all_positive": true,
+    "max_delta_pct": 43.28141423,
+    "median_abs_delta_pct": 5.119363028,
+    "n_legs": 9
+  }
+}

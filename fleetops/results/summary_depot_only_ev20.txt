@@ -1,0 +1,12 @@
+FLEET DAY SUMMARY (REPRESENTATIVE scenario; roadload presets UNCALIBRATED)
+trucks: 20 (20 EV) | tasks: 182 | completed: 156 (85.7%) | late: 0
+battery kWh driven: 8736.8 | recharged: 4179.0 | grid kWh: 4643.3 | diesel gal: 0.00
+TOU energy cost: $1549.19/day (off_peak 2950.8 kWh, on_peak 1692.5 kWh)
+demand charge: $0.00/month (facilities-related, monthly max kW; REAL-TRANSCRIBED)
+diesel cost: $0.00/day at diesel $6.47/gal (EIA CA on-highway, week of 2026-07-20) [REAL-EIA]
+charger queue wait: 632.4 min total, 118.5 min worst truck
+tariff: SCE TOU-EV-9 [REAL-TRANSCRIBED (SCE Schedule TOU-EV-9, Advice 5829-E, eff 2026-06-01)]
+STRANDED trucks: T02,T03,T07,T08,T09,T10,T11,T12,T17
+returned low-SOC (tasks aborted): T05,T19,T20
+DISPATCH CAVEAT - charging is greedy (immediate when needed), no TOU-aware scheduling; on-peak share of grid energy: 36.5%. The EV-side cost reflects this dispatch choice, not physics.
+charger efficiency 90% and SOC policy (reserve 15%, target 90%) are ASSUMED.

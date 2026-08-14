@@ -1,0 +1,52 @@
+{
+ "notes": "Depot chargers (ASSUMED) plus real public MD/HD-capable DCFC stations from AFDC (USDOT/BTS mirror, 2026-07-25); see fleetops/data/PROVENANCE.md. kw_per_plug ASSUMED.",
+ "sites": [
+  {
+   "kw_per_plug": 150.0,
+   "location": "DEPOT_CARSON",
+   "n_plugs": 4,
+   "site_id": "DEPOT_CARSON_YARD",
+   "status": "ASSUMED depot buildout"
+  },
+  {
+   "afdc_city": "Long Beach",
+   "afdc_station_name": "WattEV - Port of Long Beach (Pier A)",
+   "kw_per_plug": 240.0,
+   "kw_per_plug_status": "ASSUMED 240 kW - not in AFDC data",
+   "location": "PORT_LB",
+   "n_plugs": 26,
+   "note": "WattEV - Port of Long Beach (Pier A)",
+   "site_id": "AFDC_347225"
+  },
+  {
+   "afdc_city": "Gardena",
+   "afdc_station_name": "WattEV - Gardena",
+   "kw_per_plug": 240.0,
+   "kw_per_plug_status": "ASSUMED 240 kW - not in AFDC data",
+   "location": "WH_GARDENA_15",
+   "n_plugs": 12,
+   "note": "WattEV - Gardena",
+   "site_id": "AFDC_347220"
+  },
+  {
+   "afdc_city": "Vernon",
+   "afdc_station_name": "WattEV - Vernon (Bandini Blvd)",
+   "kw_per_plug": 240.0,
+   "kw_per_plug_status": "ASSUMED 240 kW - not in AFDC data",
+   "location": "WH_VERNON_32",
+   "n_plugs": 5,
+   "note": "WattEV - Vernon (Bandini Blvd)",
+   "site_id": "AFDC_347229"
+  },
+  {
+   "afdc_city": "Santa Fe Springs",
+   "afdc_station_name": "Tom's Truck Center Charging Corridor",
+   "kw_per_plug": 240.0,
+   "kw_per_plug_status": "ASSUMED 240 kW - not in AFDC data",
+   "location": "WH_I710_COMMERCE",
+   "n_plugs": 14,
+   "note": "Tom's Truck Center Charging Corridor (Santa Fe Springs, mapped to the I-710 warehouse node)",
+   "site_id": "AFDC_445974"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "SCE TOU-EV-9",
+  "utility": "Southern California Edison",
+  "as_of": "2026-06-01",
+  "transcribed": "2026-07-25",
+  "status_label": "REAL-TRANSCRIBED (SCE Schedule TOU-EV-9, Advice 5829-E, eff 2026-06-01)",
+  "source": "ELECTRIC_SCHEDULES_TOU-EV-9.pdf from SCE's public tariff book library (edisonintl.sharepoint.com/teams/Public/TM2/Shared Documents/Public/Regulatory/Tariff-SCE Tariff Books/Electric/Schedules/General Service & Industrial Rates/, reached via the 'General Service/Industrial Rates' link on https://www.sce.com/regulatory/regulatory-information/tariff-books/rates-pricing-choices; downloaded 2026-07-25; sha256 2c4ca070820e7491ca567ed27d893920b4bc455654aeae539687d7c4c8413b8f; local copy fleetops/data/ELECTRIC_SCHEDULES_TOU-EV-9.pdf). Rates page: PDF p.2 = Cal. P.U.C. Sheet No. 91208-E (Advice 5829-E, submitted May 27 2026, effective Jun 1 2026). TOU period definitions and season dates: PDF p.5 = Sheet No. 66652-E, Special Condition 2. Demand-charge suspension: PDF pp.1-2 and p.6 (Special Condition 4/5).",
+  "rate_option": "ONE documented option: Bundled Service, service metered and delivered at voltages BELOW 2 KV (secondary - the typical depot service), PDF p.2. Each energy value = Total Delivery + Generation UG + Fixed Recovery Charge 0.00365 + MCAM 0.00146 ($/kWh, all four printed on PDF p.2). Simplifications, stated honestly: no CARE/income-qualified adjustments; excludes the Power Factor Adjustment ($0.52/kVAR, p.2), the DWR Energy Credit (printed as 0.00000, p.2), city/county utility users taxes and any franchise fees; Direct Access / CCA unbundling not modeled (bundled UG generation used); primary (2-50 kV, p.3) and above-50 kV (p.4) voltage classes not used; holiday calendar (p.5) not modeled - weekend_holiday windows apply to weekends only in the one-day sim.",
+  "structure_note": "Per PDF p.1 (Sheet 74565-E): 'Commencing March 1, 2019, no Demand Charge shall apply to Customers receiving service under this Schedule' - phase-in pending per Special Condition 5. Hence demand value 0.00 below (REAL-TRANSCRIBED, p.2 'Facilities Related 0.00'), kept in the schema so demand-charge math is exercised and ready. Customer charge $525.16/meter/month (p.2) is transcribed but NOT included in the per-day cost proxy outputs (documented monthly fixed cost).",
+  "customer_charge_usd_month": {
+    "value": 525.16,
+    "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2 (Sheet 91208-E, eff 2026-06-01): Customer Charge $/Meter/Month, below 2 kV"
+  },
+  "demand_usd_per_kw_month": {
+    "value": 0.0,
+    "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2: Facilities Related demand charge 0.00 (no demand charge since 2019-03-01 per PDF p.1; CPUC phase-in pending)"
+  },
+  "windows": {
+    "summer": {
+      "months": [6, 7, 8, 9],
+      "weekday": [
+        {"name": "off_peak", "start": "00:00", "end": "16:00",
+         "energy_usd_per_kwh": {"value": 0.20427, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, summer Off-Peak, below 2 kV bundled: delivery Total 0.12746 + generation UG 0.07170 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "on_peak", "start": "16:00", "end": "21:00",
+         "energy_usd_per_kwh": {"value": 0.55919, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, summer On-Peak, below 2 kV bundled: delivery Total 0.28161 + generation UG 0.27247 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "off_peak", "start": "21:00", "end": "24:00",
+         "energy_usd_per_kwh": {"value": 0.20427, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, summer Off-Peak, below 2 kV bundled: delivery Total 0.12746 + generation UG 0.07170 + FRC 0.00365 + MCAM 0.00146"}}
+      ],
+      "weekend_holiday": [
+        {"name": "off_peak", "start": "00:00", "end": "16:00",
+         "energy_usd_per_kwh": {"value": 0.20427, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, summer Off-Peak, below 2 kV bundled: delivery Total 0.12746 + generation UG 0.07170 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "mid_peak", "start": "16:00", "end": "21:00",
+         "energy_usd_per_kwh": {"value": 0.37908, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, summer Mid-Peak (weekend/holiday 4-9 p.m.), below 2 kV bundled: delivery Total 0.28161 + generation UG 0.09236 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "off_peak", "start": "21:00", "end": "24:00",
+         "energy_usd_per_kwh": {"value": 0.20427, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, summer Off-Peak, below 2 kV bundled: delivery Total 0.12746 + generation UG 0.07170 + FRC 0.00365 + MCAM 0.00146"}}
+      ]
+    },
+    "winter": {
+      "months": [10, 11, 12, 1, 2, 3, 4, 5],
+      "weekday": [
+        {"name": "off_peak", "start": "00:00", "end": "08:00",
+         "energy_usd_per_kwh": {"value": 0.21490, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, winter Off-Peak, below 2 kV bundled: delivery Total 0.12746 + generation UG 0.08233 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "super_off_peak", "start": "08:00", "end": "16:00",
+         "energy_usd_per_kwh": {"value": 0.12201, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, winter Super-Off-Peak, below 2 kV bundled: delivery Total 0.07877 + generation UG 0.03813 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "mid_peak", "start": "16:00", "end": "21:00",
+         "energy_usd_per_kwh": {"value": 0.42115, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, winter Mid-Peak, below 2 kV bundled: delivery Total 0.28161 + generation UG 0.13443 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "off_peak", "start": "21:00", "end": "24:00",
+         "energy_usd_per_kwh": {"value": 0.21490, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, winter Off-Peak, below 2 kV bundled: delivery Total 0.12746 + generation UG 0.08233 + FRC 0.00365 + MCAM 0.00146"}}
+      ],
+      "weekend_holiday": [
+        {"name": "off_peak", "start": "00:00", "end": "08:00",
+         "energy_usd_per_kwh": {"value": 0.21490, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, winter Off-Peak, below 2 kV bundled: delivery Total 0.12746 + generation UG 0.08233 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "super_off_peak", "start": "08:00", "end": "16:00",
+         "energy_usd_per_kwh": {"value": 0.12201, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, winter Super-Off-Peak, below 2 kV bundled: delivery Total 0.07877 + generation UG 0.03813 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "mid_peak", "start": "16:00", "end": "21:00",
+         "energy_usd_per_kwh": {"value": 0.42115, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, winter Mid-Peak, below 2 kV bundled: delivery Total 0.28161 + generation UG 0.13443 + FRC 0.00365 + MCAM 0.00146"}},
+        {"name": "off_peak", "start": "21:00", "end": "24:00",
+         "energy_usd_per_kwh": {"value": 0.21490, "status": "REAL-TRANSCRIBED - SCE TOU-EV-9 PDF p.2, winter Off-Peak, below 2 kV bundled: delivery Total 0.12746 + generation UG 0.08233 + FRC 0.00365 + MCAM 0.00146"}}
+      ]
+    }
+  }
+}

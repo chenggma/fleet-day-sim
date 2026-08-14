@@ -1,0 +1,8 @@
+# REPRESENTATIVE scenario; roadload presets UNCALIBRATED; tariff energy values REAL-TRANSCRIBED (SCE Schedule TOU-EV-9, Advice 5829-E, eff 2026-06-01); diesel price REAL-EIA $6.471/gal (CA on-highway, week of 2026-07-20)
+scenario,policy,completion_rate,n_completed,n_tasks,n_late,n_stranded,n_returned_low_soc,strand_or_abort,on_peak_share_pct,grid_kwh_day,tou_energy_usd_day,diesel_usd_day,total_cost_usd_day_proxy,queue_wait_min_total
+diesel_ev00,naive_greedy,1.0,182,182,0,0,0,0,0.0,0.0,0.0,5688.89,5688.89,0.0
+diesel_ev00,smart_baseline,1.0,182,182,0,0,0,0,0.0,0.0,0.0,5688.89,5688.89,0.0
+depot_only_ev20,naive_greedy,0.8571,156,182,0,9,3,12,36.5,4643.3,1549.19,0.0,1549.19,632.4
+depot_only_ev20,smart_baseline,1.0,182,182,115,0,0,0,19.0,13774.8,3744.42,0.0,3744.42,3658.7
+afdc_ev20,naive_greedy,1.0,182,182,41,0,0,0,13.1,11693.7,2933.31,0.0,2933.31,266.4
+afdc_ev20,smart_baseline,1.0,182,182,53,0,0,0,0.4,11693.7,2406.27,0.0,2406.27,1071.9

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="494" viewBox="0 0 860 494" font-family="system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<rect width="860" height="494" fill="#fcfcfb"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#0b0b0b">Tornado - task completion (%), one-at-a-time</text>
+<text x="24" y="49" font-size="11.5" fill="#52514e">representative depot-only ev20 smart_baseline day - baseline 100.0 % - all ranges ASSUMED-RANGE</text>
+<rect x="24" y="62" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="39" y="71" font-size="11" fill="#52514e">parameter at LOW end of range</text>
+<rect x="230" y="62" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="245" y="71" font-size="11" fill="#52514e">parameter at HIGH end of range</text>
+<line x1="250.0" y1="90.0" x2="250.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="250.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">99.94</text>
+<line x1="380.0" y1="90.0" x2="380.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="380.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">99.97</text>
+<line x1="510.0" y1="90.0" x2="510.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="510.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">100.00</text>
+<line x1="640.0" y1="90.0" x2="640.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="640.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">100.03</text>
+<line x1="770.0" y1="90.0" x2="770.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="770.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">100.06</text>
+<text x="510.0" y="256.0" font-size="12.5" fill="#0b0b0b" text-anchor="middle">no one-at-a-time excursion moves this metric - every run stays at 100.0 %</text>
+<text x="510.0" y="450.0" font-size="11" fill="#52514e" text-anchor="middle">task completion (%)</text>
+<text x="238.0" y="114.0" font-size="12" fill="#0b0b0b" text-anchor="end">mass_kg</text>
+<text x="238.0" y="128.0" font-size="10" fill="#52514e" text-anchor="end">25000 .. 36000 kg</text>
+<text x="238.0" y="154.0" font-size="12" fill="#0b0b0b" text-anchor="end">crr</text>
+<text x="238.0" y="168.0" font-size="10" fill="#52514e" text-anchor="end">0.0048 .. 0.0072 </text>
+<text x="238.0" y="194.0" font-size="12" fill="#0b0b0b" text-anchor="end">cd</text>
+<text x="238.0" y="208.0" font-size="10" fill="#52514e" text-anchor="end">0.51 .. 0.69 </text>
+<text x="238.0" y="234.0" font-size="12" fill="#0b0b0b" text-anchor="end">drivetrain_eff</text>
+<text x="238.0" y="248.0" font-size="10" fill="#52514e" text-anchor="end">0.85 .. 0.95 </text>
+<text x="238.0" y="274.0" font-size="12" fill="#0b0b0b" text-anchor="end">regen_eff</text>
+<text x="238.0" y="288.0" font-size="10" fill="#52514e" text-anchor="end">0.3 .. 0.75 </text>
+<text x="238.0" y="314.0" font-size="12" fill="#0b0b0b" text-anchor="end">charger_eff</text>
+<text x="238.0" y="328.0" font-size="10" fill="#52514e" text-anchor="end">0.85 .. 0.95 </text>
+<text x="238.0" y="354.0" font-size="12" fill="#0b0b0b" text-anchor="end">plug_kw</text>
+<text x="238.0" y="368.0" font-size="10" fill="#52514e" text-anchor="end">150 .. 350 kW</text>
+<text x="238.0" y="394.0" font-size="12" fill="#0b0b0b" text-anchor="end">battery_kwh</text>
+<text x="238.0" y="408.0" font-size="10" fill="#52514e" text-anchor="end">400 .. 750 kWh</text>
+<line x1="510.0" y1="90.0" x2="510.0" y2="416.0" stroke="#52514e" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="510.0" y="84.0" font-size="10.5" fill="#52514e" text-anchor="middle">baseline 100.0</text>
+<text x="24" y="472.0" font-size="10.5" fill="#52514e">bsfc_g_per_kwh (190..230) swept on the DIESEL day (depot-only ev00): 100.0 -&gt; 100.0 % around baseline 100.0 - separate axis, see tornado.csv</text>
+</svg>

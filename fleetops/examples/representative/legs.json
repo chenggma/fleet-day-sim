@@ -1,0 +1,388 @@
+{
+ "legs": [
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 8.0,
+   "duration_min": 27.3,
+   "hour": "*",
+   "origin": "DEPOT_CARSON",
+   "profile": "drayage_composite"
+  },
+  {
+   "dest": "DEPOT_CARSON",
+   "distance_mi": 8.0,
+   "duration_min": 27.3,
+   "hour": "*",
+   "origin": "PORT_LB",
+   "profile": "drayage_composite"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 19.03,
+   "hour": 4,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.25,
+   "duration_min": 18.89,
+   "hour": 5,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 21.07,
+   "hour": 6,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.25,
+   "duration_min": 23.12,
+   "hour": 7,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 24.57,
+   "hour": 8,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.25,
+   "duration_min": 22.73,
+   "hour": 9,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 22.24,
+   "hour": 10,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 22.07,
+   "hour": 11,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.25,
+   "duration_min": 21.59,
+   "hour": 12,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.25,
+   "duration_min": 22.16,
+   "hour": 13,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.25,
+   "duration_min": 23.38,
+   "hour": 14,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 24.74,
+   "hour": 15,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 25.7,
+   "hour": 16,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 26.52,
+   "hour": 17,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 24.19,
+   "hour": 18,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.25,
+   "duration_min": 20.54,
+   "hour": 19,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.25,
+   "duration_min": 19.61,
+   "hour": 20,
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_I710_COMMERCE",
+   "distance_mi": 21.24,
+   "duration_min": 22.48,
+   "hour": "*",
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.75,
+   "duration_min": 18.66,
+   "hour": 4,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 18.57,
+   "hour": 5,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 20.3,
+   "hour": 6,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.73,
+   "duration_min": 23.19,
+   "hour": 7,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.72,
+   "duration_min": 24.86,
+   "hour": 8,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.75,
+   "duration_min": 22.77,
+   "hour": 9,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 21.73,
+   "hour": 10,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 21.45,
+   "hour": 11,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 21.56,
+   "hour": 12,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 22.68,
+   "hour": 13,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 25.77,
+   "hour": 14,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 29.98,
+   "hour": 15,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 30.89,
+   "hour": 16,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 32.73,
+   "hour": 17,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 30.38,
+   "hour": 18,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 23.07,
+   "hour": 19,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.75,
+   "duration_min": 19.91,
+   "hour": 20,
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 20.74,
+   "duration_min": 24.03,
+   "hour": "*",
+   "origin": "WH_I710_COMMERCE",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "WH_GARDENA_15",
+   "distance_mi": 15.0,
+   "duration_min": 47.1,
+   "hour": "*",
+   "origin": "PORT_LB",
+   "profile": "baltimore_parcel_delivery"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 15.0,
+   "duration_min": 47.1,
+   "hour": "*",
+   "origin": "WH_GARDENA_15",
+   "profile": "baltimore_parcel_delivery"
+  },
+  {
+   "dest": "WH_VERNON_32",
+   "distance_mi": 32.0,
+   "duration_min": 100.5,
+   "hour": "*",
+   "origin": "PORT_LB",
+   "profile": "baltimore_parcel_delivery"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 32.0,
+   "duration_min": 100.5,
+   "hour": "*",
+   "origin": "WH_VERNON_32",
+   "profile": "baltimore_parcel_delivery"
+  },
+  {
+   "dest": "WH_VALENCIA_45",
+   "distance_mi": 45.0,
+   "duration_min": 67.7,
+   "hour": "*",
+   "origin": "PORT_LB",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "PORT_LB",
+   "distance_mi": 45.0,
+   "duration_min": 67.7,
+   "hour": "*",
+   "origin": "WH_VALENCIA_45",
+   "profile": "hhddt_cruise"
+  },
+  {
+   "dest": "DEPOT_CARSON",
+   "distance_mi": 12.0,
+   "duration_min": 40.9,
+   "hour": "*",
+   "origin": "WH_GARDENA_15",
+   "profile": "drayage_composite"
+  },
+  {
+   "dest": "DEPOT_CARSON",
+   "distance_mi": 16.0,
+   "duration_min": 54.5,
+   "hour": "*",
+   "origin": "WH_I710_COMMERCE",
+   "profile": "drayage_composite"
+  },
+  {
+   "dest": "DEPOT_CARSON",
+   "distance_mi": 40.0,
+   "duration_min": 136.3,
+   "hour": "*",
+   "origin": "WH_VALENCIA_45",
+   "profile": "drayage_composite"
+  },
+  {
+   "dest": "DEPOT_CARSON",
+   "distance_mi": 18.0,
+   "duration_min": 61.3,
+   "hour": "*",
+   "origin": "WH_VERNON_32",
+   "profile": "drayage_composite"
+  }
+ ]
+}

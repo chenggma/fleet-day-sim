@@ -1,0 +1,10 @@
+FLEET DAY SUMMARY (REPRESENTATIVE scenario; roadload presets UNCALIBRATED)
+trucks: 20 (20 EV) | tasks: 182 | completed: 182 (100.0%) | late: 115
+battery kWh driven: 12397.3 | recharged: 12397.3 | grid kWh: 13774.8 | diesel gal: 0.00
+TOU energy cost: $3744.42/day (off_peak 11152.6 kWh, on_peak 2622.1 kWh)
+demand charge: $0.00/month (facilities-related, monthly max kW; REAL-TRANSCRIBED)
+diesel cost: $0.00/day at diesel $6.47/gal (EIA CA on-highway, week of 2026-07-20) [REAL-EIA]
+charger queue wait: 3658.7 min total, 391.2 min worst truck
+tariff: SCE TOU-EV-9 [REAL-TRANSCRIBED (SCE Schedule TOU-EV-9, Advice 5829-E, eff 2026-06-01)]
+DISPATCH CAVEAT - charge_policy=smart_baseline: a deterministic rule-based HEURISTIC BASELINE (opportunity charging below 80% SOC in task gaps/depot dwells, overnight top-up shifted out of the on-peak window, strict 20% reserve with inserted charge stops incl. detours); on-peak share of grid energy: 19.0%. Its role is bracketing [naive, smart], not optimality; a real optimizer should beat it.
+charger efficiency 90% and SOC policy (reserve 20%, target 90%) are ASSUMED.

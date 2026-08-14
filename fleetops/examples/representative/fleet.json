@@ -1,0 +1,125 @@
+{
+ "label": "REPRESENTATIVE - not customer data",
+ "trucks": [
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T01",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T02",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T03",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T04",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T05",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T06",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T07",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T08",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T09",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T10",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T11",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T12",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T13",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T14",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T15",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T16",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T17",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T18",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T19",
+   "powertrain": "diesel"
+  },
+  {
+   "battery_kwh": 565.0,
+   "depot": "DEPOT_CARSON",
+   "id": "T20",
+   "powertrain": "diesel"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+# Only needed to re-run the independent energy crosscheck; its output is committed.
+fastsim==2.1.5

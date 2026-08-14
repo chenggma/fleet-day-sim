@@ -1,0 +1,1501 @@
+{
+ "label": "REPRESENTATIVE - not customer data",
+ "tasks_by_truck": {
+  "T01": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:40",
+    "latest_end": "07:39",
+    "origin": "DEPOT_CARSON",
+    "service_min": 43.0,
+    "task_id": "T01-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:50",
+    "latest_end": "09:01",
+    "origin": "PORT_LB",
+    "service_min": 27.0,
+    "task_id": "T01-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:40",
+    "latest_end": "09:33",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 12.0,
+    "task_id": "T01-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:17",
+    "latest_end": "10:18",
+    "origin": "PORT_LB",
+    "service_min": 22.0,
+    "task_id": "T01-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:02",
+    "latest_end": "10:50",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 19.0,
+    "task_id": "T01-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:43",
+    "latest_end": "11:36",
+    "origin": "PORT_LB",
+    "service_min": 20.0,
+    "task_id": "T01-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:25",
+    "latest_end": "12:18",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 11.0,
+    "task_id": "T01-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "11:57",
+    "latest_end": "13:11",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T01-08"
+   }
+  ],
+  "T02": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:35",
+    "latest_end": "07:49",
+    "origin": "DEPOT_CARSON",
+    "service_min": 41.0,
+    "task_id": "T02-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:43",
+    "latest_end": "08:45",
+    "origin": "PORT_LB",
+    "service_min": 33.0,
+    "task_id": "T02-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:39",
+    "latest_end": "09:47",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 13.0,
+    "task_id": "T02-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:17",
+    "latest_end": "10:29",
+    "origin": "PORT_LB",
+    "service_min": 28.0,
+    "task_id": "T02-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:08",
+    "latest_end": "11:20",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 10.0,
+    "task_id": "T02-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:40",
+    "latest_end": "11:37",
+    "origin": "PORT_LB",
+    "service_min": 25.0,
+    "task_id": "T02-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:27",
+    "latest_end": "12:21",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 16.0,
+    "task_id": "T02-07"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "12:04",
+    "latest_end": "13:15",
+    "origin": "PORT_LB",
+    "service_min": 24.0,
+    "task_id": "T02-08"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:50",
+    "latest_end": "13:47",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 13.0,
+    "task_id": "T02-09"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "13:25",
+    "latest_end": "14:24",
+    "origin": "PORT_LB",
+    "service_min": 23.0,
+    "task_id": "T02-10"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "14:10",
+    "latest_end": "15:04",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 11.0,
+    "task_id": "T02-11"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "14:47",
+    "latest_end": "15:55",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T02-12"
+   }
+  ],
+  "T03": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "05:55",
+    "latest_end": "07:10",
+    "origin": "DEPOT_CARSON",
+    "service_min": 36.0,
+    "task_id": "T03-01"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "06:58",
+    "latest_end": "09:07",
+    "origin": "PORT_LB",
+    "service_min": 34.0,
+    "task_id": "T03-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:13",
+    "latest_end": "11:30",
+    "origin": "WH_VERNON_32",
+    "service_min": 18.0,
+    "task_id": "T03-03"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "11:11",
+    "latest_end": "13:26",
+    "origin": "PORT_LB",
+    "service_min": 22.0,
+    "task_id": "T03-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "13:14",
+    "latest_end": "15:39",
+    "origin": "WH_VERNON_32",
+    "service_min": 18.0,
+    "task_id": "T03-05"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "15:12",
+    "latest_end": "17:24",
+    "origin": "PORT_LB",
+    "service_min": 31.0,
+    "task_id": "T03-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "17:24",
+    "latest_end": "19:51",
+    "origin": "WH_VERNON_32",
+    "service_min": 19.0,
+    "task_id": "T03-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "19:23",
+    "latest_end": "20:42",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T03-08"
+   }
+  ],
+  "T04": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "05:35",
+    "latest_end": "06:30",
+    "origin": "DEPOT_CARSON",
+    "service_min": 42.0,
+    "task_id": "T04-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "06:44",
+    "latest_end": "07:44",
+    "origin": "PORT_LB",
+    "service_min": 32.0,
+    "task_id": "T04-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "07:37",
+    "latest_end": "08:46",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 14.0,
+    "task_id": "T04-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "08:15",
+    "latest_end": "09:15",
+    "origin": "PORT_LB",
+    "service_min": 31.0,
+    "task_id": "T04-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:10",
+    "latest_end": "10:09",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 12.0,
+    "task_id": "T04-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:45",
+    "latest_end": "10:41",
+    "origin": "PORT_LB",
+    "service_min": 26.0,
+    "task_id": "T04-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:34",
+    "latest_end": "11:42",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 20.0,
+    "task_id": "T04-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "11:15",
+    "latest_end": "12:42",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T04-08"
+   }
+  ],
+  "T05": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:45",
+    "latest_end": "07:54",
+    "origin": "DEPOT_CARSON",
+    "service_min": 40.0,
+    "task_id": "T05-01"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "07:52",
+    "latest_end": "09:39",
+    "origin": "PORT_LB",
+    "service_min": 27.0,
+    "task_id": "T05-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:27",
+    "latest_end": "11:12",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 12.0,
+    "task_id": "T05-03"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "10:47",
+    "latest_end": "12:41",
+    "origin": "PORT_LB",
+    "service_min": 28.0,
+    "task_id": "T05-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:22",
+    "latest_end": "14:12",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 20.0,
+    "task_id": "T05-05"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "13:50",
+    "latest_end": "15:33",
+    "origin": "PORT_LB",
+    "service_min": 27.0,
+    "task_id": "T05-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "15:25",
+    "latest_end": "17:22",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 20.0,
+    "task_id": "T05-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "16:53",
+    "latest_end": "18:14",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T05-08"
+   }
+  ],
+  "T06": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "05:05",
+    "latest_end": "06:09",
+    "origin": "DEPOT_CARSON",
+    "service_min": 45.0,
+    "task_id": "T06-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "06:17",
+    "latest_end": "07:09",
+    "origin": "PORT_LB",
+    "service_min": 28.0,
+    "task_id": "T06-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "07:06",
+    "latest_end": "08:13",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 11.0,
+    "task_id": "T06-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:41",
+    "latest_end": "08:49",
+    "origin": "PORT_LB",
+    "service_min": 30.0,
+    "task_id": "T06-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:34",
+    "latest_end": "09:39",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 13.0,
+    "task_id": "T06-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:12",
+    "latest_end": "10:13",
+    "origin": "PORT_LB",
+    "service_min": 32.0,
+    "task_id": "T06-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:06",
+    "latest_end": "10:57",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 20.0,
+    "task_id": "T06-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "10:48",
+    "latest_end": "11:53",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T06-08"
+   }
+  ],
+  "T07": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "05:20",
+    "latest_end": "06:35",
+    "origin": "DEPOT_CARSON",
+    "service_min": 43.0,
+    "task_id": "T07-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "06:30",
+    "latest_end": "07:28",
+    "origin": "PORT_LB",
+    "service_min": 33.0,
+    "task_id": "T07-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "07:24",
+    "latest_end": "08:24",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 19.0,
+    "task_id": "T07-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "08:07",
+    "latest_end": "09:12",
+    "origin": "PORT_LB",
+    "service_min": 27.0,
+    "task_id": "T07-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:58",
+    "latest_end": "10:03",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 12.0,
+    "task_id": "T07-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:35",
+    "latest_end": "10:26",
+    "origin": "PORT_LB",
+    "service_min": 22.0,
+    "task_id": "T07-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:20",
+    "latest_end": "11:10",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 10.0,
+    "task_id": "T07-07"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:51",
+    "latest_end": "11:52",
+    "origin": "PORT_LB",
+    "service_min": 25.0,
+    "task_id": "T07-08"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:39",
+    "latest_end": "12:44",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 20.0,
+    "task_id": "T07-09"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "12:20",
+    "latest_end": "13:19",
+    "origin": "PORT_LB",
+    "service_min": 22.0,
+    "task_id": "T07-10"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "13:04",
+    "latest_end": "14:10",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 16.0,
+    "task_id": "T07-11"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "13:42",
+    "latest_end": "14:54",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T07-12"
+   }
+  ],
+  "T08": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:20",
+    "latest_end": "07:33",
+    "origin": "DEPOT_CARSON",
+    "service_min": 35.0,
+    "task_id": "T08-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:22",
+    "latest_end": "08:27",
+    "origin": "PORT_LB",
+    "service_min": 23.0,
+    "task_id": "T08-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:08",
+    "latest_end": "09:22",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 20.0,
+    "task_id": "T08-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "08:53",
+    "latest_end": "09:53",
+    "origin": "PORT_LB",
+    "service_min": 28.0,
+    "task_id": "T08-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:46",
+    "latest_end": "10:37",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 20.0,
+    "task_id": "T08-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:29",
+    "latest_end": "11:21",
+    "origin": "PORT_LB",
+    "service_min": 29.0,
+    "task_id": "T08-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:20",
+    "latest_end": "12:20",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 16.0,
+    "task_id": "T08-07"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "11:57",
+    "latest_end": "13:00",
+    "origin": "PORT_LB",
+    "service_min": 20.0,
+    "task_id": "T08-08"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:39",
+    "latest_end": "13:50",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 14.0,
+    "task_id": "T08-09"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "13:15",
+    "latest_end": "14:05",
+    "origin": "PORT_LB",
+    "service_min": 25.0,
+    "task_id": "T08-10"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "14:02",
+    "latest_end": "15:13",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 18.0,
+    "task_id": "T08-11"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "14:46",
+    "latest_end": "15:52",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T08-12"
+   }
+  ],
+  "T09": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:40",
+    "latest_end": "07:36",
+    "origin": "DEPOT_CARSON",
+    "service_min": 41.0,
+    "task_id": "T09-01"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "07:48",
+    "latest_end": "10:11",
+    "origin": "PORT_LB",
+    "service_min": 31.0,
+    "task_id": "T09-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:00",
+    "latest_end": "12:29",
+    "origin": "WH_VERNON_32",
+    "service_min": 12.0,
+    "task_id": "T09-03"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "11:52",
+    "latest_end": "14:08",
+    "origin": "PORT_LB",
+    "service_min": 20.0,
+    "task_id": "T09-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "13:53",
+    "latest_end": "16:13",
+    "origin": "WH_VERNON_32",
+    "service_min": 19.0,
+    "task_id": "T09-05"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "15:52",
+    "latest_end": "18:09",
+    "origin": "PORT_LB",
+    "service_min": 20.0,
+    "task_id": "T09-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "17:53",
+    "latest_end": "20:23",
+    "origin": "WH_VERNON_32",
+    "service_min": 11.0,
+    "task_id": "T09-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "19:44",
+    "latest_end": "20:43",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T09-08"
+   }
+  ],
+  "T10": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "05:35",
+    "latest_end": "06:50",
+    "origin": "DEPOT_CARSON",
+    "service_min": 37.0,
+    "task_id": "T10-01"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "06:39",
+    "latest_end": "09:09",
+    "origin": "PORT_LB",
+    "service_min": 35.0,
+    "task_id": "T10-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:55",
+    "latest_end": "11:17",
+    "origin": "WH_VERNON_32",
+    "service_min": 11.0,
+    "task_id": "T10-03"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "10:46",
+    "latest_end": "13:13",
+    "origin": "PORT_LB",
+    "service_min": 24.0,
+    "task_id": "T10-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:51",
+    "latest_end": "15:11",
+    "origin": "WH_VERNON_32",
+    "service_min": 12.0,
+    "task_id": "T10-05"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "14:43",
+    "latest_end": "17:05",
+    "origin": "PORT_LB",
+    "service_min": 25.0,
+    "task_id": "T10-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "16:49",
+    "latest_end": "19:13",
+    "origin": "WH_VERNON_32",
+    "service_min": 14.0,
+    "task_id": "T10-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "18:43",
+    "latest_end": "19:54",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T10-08"
+   }
+  ],
+  "T11": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "05:30",
+    "latest_end": "06:44",
+    "origin": "DEPOT_CARSON",
+    "service_min": 41.0,
+    "task_id": "T11-01"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "06:38",
+    "latest_end": "09:05",
+    "origin": "PORT_LB",
+    "service_min": 29.0,
+    "task_id": "T11-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:48",
+    "latest_end": "11:13",
+    "origin": "WH_VERNON_32",
+    "service_min": 16.0,
+    "task_id": "T11-03"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "10:44",
+    "latest_end": "13:06",
+    "origin": "PORT_LB",
+    "service_min": 31.0,
+    "task_id": "T11-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:56",
+    "latest_end": "15:15",
+    "origin": "WH_VERNON_32",
+    "service_min": 17.0,
+    "task_id": "T11-05"
+   },
+   {
+    "dest": "WH_VERNON_32",
+    "earliest_start": "14:53",
+    "latest_end": "17:06",
+    "origin": "PORT_LB",
+    "service_min": 23.0,
+    "task_id": "T11-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "16:57",
+    "latest_end": "19:04",
+    "origin": "WH_VERNON_32",
+    "service_min": 13.0,
+    "task_id": "T11-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "18:50",
+    "latest_end": "20:06",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T11-08"
+   }
+  ],
+  "T12": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:25",
+    "latest_end": "07:17",
+    "origin": "DEPOT_CARSON",
+    "service_min": 42.0,
+    "task_id": "T12-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:34",
+    "latest_end": "08:23",
+    "origin": "PORT_LB",
+    "service_min": 22.0,
+    "task_id": "T12-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:19",
+    "latest_end": "09:16",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 20.0,
+    "task_id": "T12-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:04",
+    "latest_end": "10:02",
+    "origin": "PORT_LB",
+    "service_min": 22.0,
+    "task_id": "T12-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:49",
+    "latest_end": "10:39",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 10.0,
+    "task_id": "T12-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:22",
+    "latest_end": "11:30",
+    "origin": "PORT_LB",
+    "service_min": 27.0,
+    "task_id": "T12-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:11",
+    "latest_end": "12:12",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 14.0,
+    "task_id": "T12-07"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "11:46",
+    "latest_end": "12:38",
+    "origin": "PORT_LB",
+    "service_min": 26.0,
+    "task_id": "T12-08"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:35",
+    "latest_end": "13:44",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 18.0,
+    "task_id": "T12-09"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "13:14",
+    "latest_end": "14:26",
+    "origin": "PORT_LB",
+    "service_min": 35.0,
+    "task_id": "T12-10"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "14:11",
+    "latest_end": "15:17",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 13.0,
+    "task_id": "T12-11"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "14:50",
+    "latest_end": "16:12",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T12-12"
+   }
+  ],
+  "T13": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:05",
+    "latest_end": "07:18",
+    "origin": "DEPOT_CARSON",
+    "service_min": 38.0,
+    "task_id": "T13-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:10",
+    "latest_end": "08:11",
+    "origin": "PORT_LB",
+    "service_min": 33.0,
+    "task_id": "T13-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:06",
+    "latest_end": "09:09",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 15.0,
+    "task_id": "T13-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "08:46",
+    "latest_end": "09:57",
+    "origin": "PORT_LB",
+    "service_min": 34.0,
+    "task_id": "T13-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:45",
+    "latest_end": "10:53",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 10.0,
+    "task_id": "T13-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:18",
+    "latest_end": "11:17",
+    "origin": "PORT_LB",
+    "service_min": 23.0,
+    "task_id": "T13-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:03",
+    "latest_end": "12:12",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 10.0,
+    "task_id": "T13-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "11:34",
+    "latest_end": "12:42",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T13-08"
+   }
+  ],
+  "T14": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "05:15",
+    "latest_end": "06:24",
+    "origin": "DEPOT_CARSON",
+    "service_min": 41.0,
+    "task_id": "T14-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "06:23",
+    "latest_end": "07:22",
+    "origin": "PORT_LB",
+    "service_min": 34.0,
+    "task_id": "T14-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "07:18",
+    "latest_end": "08:12",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 12.0,
+    "task_id": "T14-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:54",
+    "latest_end": "08:49",
+    "origin": "PORT_LB",
+    "service_min": 28.0,
+    "task_id": "T14-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:45",
+    "latest_end": "09:37",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 17.0,
+    "task_id": "T14-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:27",
+    "latest_end": "10:17",
+    "origin": "PORT_LB",
+    "service_min": 34.0,
+    "task_id": "T14-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:23",
+    "latest_end": "11:11",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 18.0,
+    "task_id": "T14-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "11:03",
+    "latest_end": "12:20",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T14-08"
+   }
+  ],
+  "T15": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:25",
+    "latest_end": "07:22",
+    "origin": "DEPOT_CARSON",
+    "service_min": 42.0,
+    "task_id": "T15-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:34",
+    "latest_end": "08:37",
+    "origin": "PORT_LB",
+    "service_min": 33.0,
+    "task_id": "T15-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:30",
+    "latest_end": "09:26",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 17.0,
+    "task_id": "T15-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:12",
+    "latest_end": "10:05",
+    "origin": "PORT_LB",
+    "service_min": 32.0,
+    "task_id": "T15-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:07",
+    "latest_end": "11:06",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 10.0,
+    "task_id": "T15-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:39",
+    "latest_end": "11:34",
+    "origin": "PORT_LB",
+    "service_min": 20.0,
+    "task_id": "T15-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:21",
+    "latest_end": "12:32",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 16.0,
+    "task_id": "T15-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "11:58",
+    "latest_end": "13:21",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T15-08"
+   }
+  ],
+  "T16": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:10",
+    "latest_end": "07:06",
+    "origin": "DEPOT_CARSON",
+    "service_min": 50.0,
+    "task_id": "T16-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:27",
+    "latest_end": "08:21",
+    "origin": "PORT_LB",
+    "service_min": 26.0,
+    "task_id": "T16-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:16",
+    "latest_end": "09:07",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 14.0,
+    "task_id": "T16-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "08:55",
+    "latest_end": "09:46",
+    "origin": "PORT_LB",
+    "service_min": 21.0,
+    "task_id": "T16-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:41",
+    "latest_end": "10:30",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 15.0,
+    "task_id": "T16-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:19",
+    "latest_end": "11:22",
+    "origin": "PORT_LB",
+    "service_min": 35.0,
+    "task_id": "T16-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:16",
+    "latest_end": "12:07",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 18.0,
+    "task_id": "T16-07"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "11:55",
+    "latest_end": "12:44",
+    "origin": "PORT_LB",
+    "service_min": 21.0,
+    "task_id": "T16-08"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:38",
+    "latest_end": "13:30",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 18.0,
+    "task_id": "T16-09"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "13:18",
+    "latest_end": "14:17",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T16-10"
+   }
+  ],
+  "T17": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:35",
+    "latest_end": "07:39",
+    "origin": "DEPOT_CARSON",
+    "service_min": 42.0,
+    "task_id": "T17-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:44",
+    "latest_end": "08:39",
+    "origin": "PORT_LB",
+    "service_min": 23.0,
+    "task_id": "T17-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "08:30",
+    "latest_end": "09:38",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 19.0,
+    "task_id": "T17-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:14",
+    "latest_end": "10:04",
+    "origin": "PORT_LB",
+    "service_min": 21.0,
+    "task_id": "T17-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:58",
+    "latest_end": "10:59",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 19.0,
+    "task_id": "T17-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "10:40",
+    "latest_end": "11:33",
+    "origin": "PORT_LB",
+    "service_min": 30.0,
+    "task_id": "T17-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "11:32",
+    "latest_end": "12:39",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 14.0,
+    "task_id": "T17-07"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "12:07",
+    "latest_end": "13:02",
+    "origin": "PORT_LB",
+    "service_min": 30.0,
+    "task_id": "T17-08"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:59",
+    "latest_end": "13:58",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 13.0,
+    "task_id": "T17-09"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "13:34",
+    "latest_end": "14:41",
+    "origin": "PORT_LB",
+    "service_min": 24.0,
+    "task_id": "T17-10"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "14:20",
+    "latest_end": "15:20",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 20.0,
+    "task_id": "T17-11"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "15:06",
+    "latest_end": "16:17",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T17-12"
+   }
+  ],
+  "T18": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "05:50",
+    "latest_end": "07:01",
+    "origin": "DEPOT_CARSON",
+    "service_min": 49.0,
+    "task_id": "T18-01"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "07:06",
+    "latest_end": "08:11",
+    "origin": "PORT_LB",
+    "service_min": 23.0,
+    "task_id": "T18-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "07:52",
+    "latest_end": "08:47",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 11.0,
+    "task_id": "T18-03"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "08:27",
+    "latest_end": "09:27",
+    "origin": "PORT_LB",
+    "service_min": 28.0,
+    "task_id": "T18-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:19",
+    "latest_end": "10:09",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 12.0,
+    "task_id": "T18-05"
+   },
+   {
+    "dest": "WH_I710_COMMERCE",
+    "earliest_start": "09:54",
+    "latest_end": "10:51",
+    "origin": "PORT_LB",
+    "service_min": 27.0,
+    "task_id": "T18-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "10:44",
+    "latest_end": "11:35",
+    "origin": "WH_I710_COMMERCE",
+    "service_min": 15.0,
+    "task_id": "T18-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "11:20",
+    "latest_end": "12:32",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T18-08"
+   }
+  ],
+  "T19": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:25",
+    "latest_end": "07:38",
+    "origin": "DEPOT_CARSON",
+    "service_min": 35.0,
+    "task_id": "T19-01"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "07:27",
+    "latest_end": "09:03",
+    "origin": "PORT_LB",
+    "service_min": 29.0,
+    "task_id": "T19-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:04",
+    "latest_end": "10:41",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 20.0,
+    "task_id": "T19-03"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "10:32",
+    "latest_end": "12:07",
+    "origin": "PORT_LB",
+    "service_min": 28.0,
+    "task_id": "T19-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:07",
+    "latest_end": "14:03",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 11.0,
+    "task_id": "T19-05"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "13:26",
+    "latest_end": "15:08",
+    "origin": "PORT_LB",
+    "service_min": 24.0,
+    "task_id": "T19-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "14:58",
+    "latest_end": "16:50",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 14.0,
+    "task_id": "T19-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "16:20",
+    "latest_end": "17:23",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T19-08"
+   }
+  ],
+  "T20": [
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "06:45",
+    "latest_end": "07:45",
+    "origin": "DEPOT_CARSON",
+    "service_min": 50.0,
+    "task_id": "T20-01"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "08:02",
+    "latest_end": "09:55",
+    "origin": "PORT_LB",
+    "service_min": 21.0,
+    "task_id": "T20-02"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "09:31",
+    "latest_end": "11:17",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 11.0,
+    "task_id": "T20-03"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "10:50",
+    "latest_end": "12:22",
+    "origin": "PORT_LB",
+    "service_min": 28.0,
+    "task_id": "T20-04"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "12:25",
+    "latest_end": "14:08",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 10.0,
+    "task_id": "T20-05"
+   },
+   {
+    "dest": "WH_VALENCIA_45",
+    "earliest_start": "13:43",
+    "latest_end": "15:24",
+    "origin": "PORT_LB",
+    "service_min": 24.0,
+    "task_id": "T20-06"
+   },
+   {
+    "dest": "PORT_LB",
+    "earliest_start": "15:15",
+    "latest_end": "16:53",
+    "origin": "WH_VALENCIA_45",
+    "service_min": 20.0,
+    "task_id": "T20-07"
+   },
+   {
+    "dest": "DEPOT_CARSON",
+    "earliest_start": "16:43",
+    "latest_end": "18:02",
+    "origin": "PORT_LB",
+    "service_min": 0.0,
+    "task_id": "T20-08"
+   }
+  ]
+ }
+}

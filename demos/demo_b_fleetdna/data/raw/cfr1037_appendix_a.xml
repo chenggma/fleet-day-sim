@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<DIV9 N="Appendix A to Part 1037" TYPE="APPENDIX" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-40/part-1037/appendix-Appendix A to Part 1037&quot;,&quot;citation&quot;:&quot;Appendix A to Part 1037, Title 40&quot;}">
+<HEAD>Appendix A to Part 1037 — Heavy-Duty Transient Test Cycle
+</HEAD>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<THEAD>
+<TR>
+<TH class="center border-top-single border-bottom-single border-right-single">Time<br></br>(sec)</TH>
+<TH class="center border-top-single border-bottom-single">Speed<br></br>(mi/hr)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">1</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">2</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">3</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">4</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">5</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">6</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">7</TD>
+<TD class="right">0.41</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">8</TD>
+<TD class="right">1.18</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">9</TD>
+<TD class="right">2.26</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">10</TD>
+<TD class="right">3.19</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">11</TD>
+<TD class="right">3.97</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">12</TD>
+<TD class="right">4.66</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">13</TD>
+<TD class="right">5.32</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">14</TD>
+<TD class="right">5.94</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">15</TD>
+<TD class="right">6.48</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">16</TD>
+<TD class="right">6.91</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">17</TD>
+<TD class="right">7.28</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">18</TD>
+<TD class="right">7.64</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">19</TD>
+<TD class="right">8.02</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">20</TD>
+<TD class="right">8.36</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">21</TD>
+<TD class="right">8.60</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">22</TD>
+<TD class="right">8.74</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">23</TD>
+<TD class="right">8.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">24</TD>
+<TD class="right">8.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">25</TD>
+<TD class="right">8.76</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">26</TD>
+<TD class="right">8.66</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">27</TD>
+<TD class="right">8.58</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">28</TD>
+<TD class="right">8.52</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">29</TD>
+<TD class="right">8.46</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">30</TD>
+<TD class="right">8.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">31</TD>
+<TD class="right">8.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">32</TD>
+<TD class="right">8.21</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">33</TD>
+<TD class="right">8.11</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">34</TD>
+<TD class="right">8.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">35</TD>
+<TD class="right">7.94</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">36</TD>
+<TD class="right">7.94</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">37</TD>
+<TD class="right">7.80</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">38</TD>
+<TD class="right">7.43</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">39</TD>
+<TD class="right">6.79</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">40</TD>
+<TD class="right">5.81</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">41</TD>
+<TD class="right">4.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">42</TD>
+<TD class="right">3.03</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">43</TD>
+<TD class="right">1.88</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">44</TD>
+<TD class="right">1.15</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">45</TD>
+<TD class="right">1.14</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">46</TD>
+<TD class="right">1.12</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">47</TD>
+<TD class="right">1.11</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">48</TD>
+<TD class="right">1.19</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">49</TD>
+<TD class="right">1.57</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">50</TD>
+<TD class="right">2.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">51</TD>
+<TD class="right">3.37</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">52</TD>
+<TD class="right">4.51</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">53</TD>
+<TD class="right">5.56</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">54</TD>
+<TD class="right">6.41</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">55</TD>
+<TD class="right">7.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">56</TD>
+<TD class="right">7.59</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">57</TD>
+<TD class="right">7.99</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">58</TD>
+<TD class="right">8.32</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">59</TD>
+<TD class="right">8.64</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">60</TD>
+<TD class="right">8.91</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">61</TD>
+<TD class="right">9.13</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">62</TD>
+<TD class="right">9.29</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">63</TD>
+<TD class="right">9.40</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">64</TD>
+<TD class="right">9.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">65</TD>
+<TD class="right">9.20</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">66</TD>
+<TD class="right">8.84</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">67</TD>
+<TD class="right">8.35</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">68</TD>
+<TD class="right">7.81</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">69</TD>
+<TD class="right">7.22</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">70</TD>
+<TD class="right">6.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">71</TD>
+<TD class="right">6.13</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">72</TD>
+<TD class="right">5.75</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">73</TD>
+<TD class="right">5.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">74</TD>
+<TD class="right">5.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">75</TD>
+<TD class="right">5.80</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">76</TD>
+<TD class="right">5.95</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">77</TD>
+<TD class="right">6.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">78</TD>
+<TD class="right">6.21</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">79</TD>
+<TD class="right">6.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">80</TD>
+<TD class="right">6.34</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">81</TD>
+<TD class="right">6.47</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">82</TD>
+<TD class="right">6.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">83</TD>
+<TD class="right">6.88</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">84</TD>
+<TD class="right">7.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">85</TD>
+<TD class="right">7.05</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">86</TD>
+<TD class="right">7.01</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">87</TD>
+<TD class="right">6.90</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">88</TD>
+<TD class="right">6.88</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">89</TD>
+<TD class="right">6.89</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">90</TD>
+<TD class="right">6.96</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">91</TD>
+<TD class="right">7.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">92</TD>
+<TD class="right">7.17</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">93</TD>
+<TD class="right">7.29</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">94</TD>
+<TD class="right">7.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">95</TD>
+<TD class="right">7.48</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">96</TD>
+<TD class="right">7.57</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">97</TD>
+<TD class="right">7.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">98</TD>
+<TD class="right">7.59</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">99</TD>
+<TD class="right">7.53</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">100</TD>
+<TD class="right">7.46</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">101</TD>
+<TD class="right">7.40</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">102</TD>
+<TD class="right">7.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">103</TD>
+<TD class="right">7.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">104</TD>
+<TD class="right">7.37</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">105</TD>
+<TD class="right">7.37</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">106</TD>
+<TD class="right">7.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">107</TD>
+<TD class="right">7.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">108</TD>
+<TD class="right">7.43</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">109</TD>
+<TD class="right">7.40</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">110</TD>
+<TD class="right">7.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">111</TD>
+<TD class="right">7.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">112</TD>
+<TD class="right">7.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">113</TD>
+<TD class="right">7.57</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">114</TD>
+<TD class="right">7.60</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">115</TD>
+<TD class="right">7.60</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">116</TD>
+<TD class="right">7.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">117</TD>
+<TD class="right">7.64</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">118</TD>
+<TD class="right">7.68</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">119</TD>
+<TD class="right">7.74</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">120</TD>
+<TD class="right">7.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">121</TD>
+<TD class="right">7.90</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">122</TD>
+<TD class="right">7.96</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">123</TD>
+<TD class="right">7.99</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">124</TD>
+<TD class="right">8.02</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">125</TD>
+<TD class="right">8.01</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">126</TD>
+<TD class="right">7.87</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">127</TD>
+<TD class="right">7.59</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">128</TD>
+<TD class="right">7.20</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">129</TD>
+<TD class="right">6.52</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">130</TD>
+<TD class="right">5.53</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">131</TD>
+<TD class="right">4.36</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">132</TD>
+<TD class="right">3.30</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">133</TD>
+<TD class="right">2.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">134</TD>
+<TD class="right">1.94</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">135</TD>
+<TD class="right">1.56</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">136</TD>
+<TD class="right">0.95</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">137</TD>
+<TD class="right">0.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">138</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">139</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">140</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">141</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">142</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">143</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">144</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">145</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">146</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">147</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">148</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">149</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">150</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">151</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">152</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">153</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">154</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">155</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">156</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">157</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">158</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">159</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">160</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">161</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">162</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">163</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">164</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">165</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">166</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">167</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">168</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">169</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">170</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">171</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">172</TD>
+<TD class="right">1.11</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">173</TD>
+<TD class="right">2.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">174</TD>
+<TD class="right">4.45</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">175</TD>
+<TD class="right">5.68</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">176</TD>
+<TD class="right">6.75</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">177</TD>
+<TD class="right">7.59</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">178</TD>
+<TD class="right">7.75</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">179</TD>
+<TD class="right">7.63</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">180</TD>
+<TD class="right">7.67</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">181</TD>
+<TD class="right">8.70</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">182</TD>
+<TD class="right">10.20</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">183</TD>
+<TD class="right">11.92</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">184</TD>
+<TD class="right">12.84</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">185</TD>
+<TD class="right">13.27</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">186</TD>
+<TD class="right">13.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">187</TD>
+<TD class="right">13.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">188</TD>
+<TD class="right">14.15</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">189</TD>
+<TD class="right">14.84</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">190</TD>
+<TD class="right">16.49</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">191</TD>
+<TD class="right">18.33</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">192</TD>
+<TD class="right">20.36</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">193</TD>
+<TD class="right">21.47</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">194</TD>
+<TD class="right">22.35</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">195</TD>
+<TD class="right">22.96</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">196</TD>
+<TD class="right">23.46</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">197</TD>
+<TD class="right">23.92</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">198</TD>
+<TD class="right">24.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">199</TD>
+<TD class="right">24.99</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">200</TD>
+<TD class="right">25.91</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">201</TD>
+<TD class="right">26.26</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">202</TD>
+<TD class="right">26.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">203</TD>
+<TD class="right">26.26</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">204</TD>
+<TD class="right">26.49</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">205</TD>
+<TD class="right">26.76</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">206</TD>
+<TD class="right">27.07</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">207</TD>
+<TD class="right">26.64</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">208</TD>
+<TD class="right">25.99</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">209</TD>
+<TD class="right">24.77</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">210</TD>
+<TD class="right">24.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">211</TD>
+<TD class="right">23.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">212</TD>
+<TD class="right">22.73</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">213</TD>
+<TD class="right">22.16</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">214</TD>
+<TD class="right">21.66</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">215</TD>
+<TD class="right">21.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">216</TD>
+<TD class="right">21.43</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">217</TD>
+<TD class="right">20.67</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">218</TD>
+<TD class="right">17.98</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">219</TD>
+<TD class="right">13.15</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">220</TD>
+<TD class="right">7.71</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">221</TD>
+<TD class="right">3.30</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">222</TD>
+<TD class="right">0.88</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">223</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">224</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">225</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">226</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">227</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">228</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">229</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">230</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">231</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">232</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">233</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">234</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">235</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">236</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">237</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">238</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">239</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">240</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">241</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">242</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">243</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">244</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">245</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">246</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">247</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">248</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">249</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">250</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">251</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">252</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">253</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">254</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">255</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">256</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">257</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">258</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">259</TD>
+<TD class="right">0.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">260</TD>
+<TD class="right">1.57</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">261</TD>
+<TD class="right">3.07</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">262</TD>
+<TD class="right">4.57</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">263</TD>
+<TD class="right">5.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">264</TD>
+<TD class="right">6.95</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">265</TD>
+<TD class="right">8.05</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">266</TD>
+<TD class="right">9.13</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">267</TD>
+<TD class="right">10.05</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">268</TD>
+<TD class="right">11.62</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">269</TD>
+<TD class="right">12.92</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">270</TD>
+<TD class="right">13.84</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">271</TD>
+<TD class="right">14.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">272</TD>
+<TD class="right">15.64</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">273</TD>
+<TD class="right">17.14</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">274</TD>
+<TD class="right">18.21</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">275</TD>
+<TD class="right">18.90</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">276</TD>
+<TD class="right">19.44</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">277</TD>
+<TD class="right">20.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">278</TD>
+<TD class="right">21.89</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">279</TD>
+<TD class="right">24.15</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">280</TD>
+<TD class="right">26.26</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">281</TD>
+<TD class="right">26.95</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">282</TD>
+<TD class="right">27.03</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">283</TD>
+<TD class="right">27.30</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">284</TD>
+<TD class="right">28.10</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">285</TD>
+<TD class="right">29.44</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">286</TD>
+<TD class="right">30.78</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">287</TD>
+<TD class="right">32.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">288</TD>
+<TD class="right">33.24</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">289</TD>
+<TD class="right">34.46</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">290</TD>
+<TD class="right">35.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">291</TD>
+<TD class="right">35.88</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">292</TD>
+<TD class="right">36.03</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">293</TD>
+<TD class="right">35.84</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">294</TD>
+<TD class="right">35.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">295</TD>
+<TD class="right">35.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">296</TD>
+<TD class="right">35.19</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">297</TD>
+<TD class="right">35.12</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">298</TD>
+<TD class="right">35.12</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">299</TD>
+<TD class="right">35.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">300</TD>
+<TD class="right">35.08</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">301</TD>
+<TD class="right">35.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">302</TD>
+<TD class="right">35.34</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">303</TD>
+<TD class="right">35.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">304</TD>
+<TD class="right">35.77</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">305</TD>
+<TD class="right">35.81</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">306</TD>
+<TD class="right">35.92</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">307</TD>
+<TD class="right">36.23</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">308</TD>
+<TD class="right">36.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">309</TD>
+<TD class="right">36.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">310</TD>
+<TD class="right">36.26</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">311</TD>
+<TD class="right">36.07</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">312</TD>
+<TD class="right">35.84</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">313</TD>
+<TD class="right">35.96</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">314</TD>
+<TD class="right">36.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">315</TD>
+<TD class="right">35.57</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">316</TD>
+<TD class="right">35.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">317</TD>
+<TD class="right">34.08</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">318</TD>
+<TD class="right">33.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">319</TD>
+<TD class="right">32.20</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">320</TD>
+<TD class="right">30.32</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">321</TD>
+<TD class="right">28.48</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">322</TD>
+<TD class="right">26.95</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">323</TD>
+<TD class="right">26.18</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">324</TD>
+<TD class="right">25.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">325</TD>
+<TD class="right">24.77</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">326</TD>
+<TD class="right">23.46</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">327</TD>
+<TD class="right">22.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">328</TD>
+<TD class="right">20.97</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">329</TD>
+<TD class="right">20.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">330</TD>
+<TD class="right">18.90</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">331</TD>
+<TD class="right">18.17</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">332</TD>
+<TD class="right">16.48</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">333</TD>
+<TD class="right">15.07</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">334</TD>
+<TD class="right">12.23</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">335</TD>
+<TD class="right">10.08</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">336</TD>
+<TD class="right">7.71</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">337</TD>
+<TD class="right">7.32</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">338</TD>
+<TD class="right">8.63</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">339</TD>
+<TD class="right">10.77</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">340</TD>
+<TD class="right">12.65</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">341</TD>
+<TD class="right">13.88</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">342</TD>
+<TD class="right">15.03</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">343</TD>
+<TD class="right">15.64</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">344</TD>
+<TD class="right">16.99</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">345</TD>
+<TD class="right">17.98</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">346</TD>
+<TD class="right">19.13</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">347</TD>
+<TD class="right">18.67</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">348</TD>
+<TD class="right">18.25</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">349</TD>
+<TD class="right">18.17</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">350</TD>
+<TD class="right">18.40</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">351</TD>
+<TD class="right">19.63</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">352</TD>
+<TD class="right">20.32</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">353</TD>
+<TD class="right">21.43</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">354</TD>
+<TD class="right">21.47</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">355</TD>
+<TD class="right">21.97</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">356</TD>
+<TD class="right">22.27</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">357</TD>
+<TD class="right">22.69</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">358</TD>
+<TD class="right">23.15</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">359</TD>
+<TD class="right">23.69</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">360</TD>
+<TD class="right">23.96</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">361</TD>
+<TD class="right">24.27</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">362</TD>
+<TD class="right">24.34</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">363</TD>
+<TD class="right">24.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">364</TD>
+<TD class="right">24.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">365</TD>
+<TD class="right">24.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">366</TD>
+<TD class="right">24.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">367</TD>
+<TD class="right">24.23</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">368</TD>
+<TD class="right">24.69</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">369</TD>
+<TD class="right">25.11</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">370</TD>
+<TD class="right">25.53</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">371</TD>
+<TD class="right">25.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">372</TD>
+<TD class="right">24.58</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">373</TD>
+<TD class="right">23.77</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">374</TD>
+<TD class="right">23.54</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">375</TD>
+<TD class="right">23.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">376</TD>
+<TD class="right">24.15</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">377</TD>
+<TD class="right">24.30</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">378</TD>
+<TD class="right">24.15</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">379</TD>
+<TD class="right">23.19</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">380</TD>
+<TD class="right">22.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">381</TD>
+<TD class="right">21.93</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">382</TD>
+<TD class="right">21.85</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">383</TD>
+<TD class="right">21.55</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">384</TD>
+<TD class="right">21.89</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">385</TD>
+<TD class="right">21.97</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">386</TD>
+<TD class="right">21.97</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">387</TD>
+<TD class="right">22.01</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">388</TD>
+<TD class="right">21.85</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">389</TD>
+<TD class="right">21.62</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">390</TD>
+<TD class="right">21.62</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">391</TD>
+<TD class="right">22.01</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">392</TD>
+<TD class="right">22.81</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">393</TD>
+<TD class="right">23.54</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">394</TD>
+<TD class="right">24.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">395</TD>
+<TD class="right">24.80</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">396</TD>
+<TD class="right">24.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">397</TD>
+<TD class="right">23.12</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">398</TD>
+<TD class="right">21.62</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">399</TD>
+<TD class="right">19.90</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">400</TD>
+<TD class="right">18.86</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">401</TD>
+<TD class="right">17.79</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">402</TD>
+<TD class="right">17.25</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">403</TD>
+<TD class="right">16.91</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">404</TD>
+<TD class="right">16.75</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">405</TD>
+<TD class="right">16.75</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">406</TD>
+<TD class="right">16.87</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">407</TD>
+<TD class="right">16.37</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">408</TD>
+<TD class="right">16.37</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">409</TD>
+<TD class="right">16.49</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">410</TD>
+<TD class="right">17.21</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">411</TD>
+<TD class="right">17.41</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">412</TD>
+<TD class="right">17.37</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">413</TD>
+<TD class="right">16.87</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">414</TD>
+<TD class="right">16.72</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">415</TD>
+<TD class="right">16.22</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">416</TD>
+<TD class="right">15.76</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">417</TD>
+<TD class="right">14.72</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">418</TD>
+<TD class="right">13.69</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">419</TD>
+<TD class="right">12.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">420</TD>
+<TD class="right">10.43</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">421</TD>
+<TD class="right">8.71</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">422</TD>
+<TD class="right">7.44</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">423</TD>
+<TD class="right">5.71</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">424</TD>
+<TD class="right">4.22</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">425</TD>
+<TD class="right">2.30</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">426</TD>
+<TD class="right">1.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">427</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">428</TD>
+<TD class="right">0.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">429</TD>
+<TD class="right">1.19</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">430</TD>
+<TD class="right">1.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">431</TD>
+<TD class="right">1.53</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">432</TD>
+<TD class="right">2.34</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">433</TD>
+<TD class="right">4.29</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">434</TD>
+<TD class="right">7.25</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">435</TD>
+<TD class="right">10.20</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">436</TD>
+<TD class="right">12.46</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">437</TD>
+<TD class="right">14.53</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">438</TD>
+<TD class="right">16.22</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">439</TD>
+<TD class="right">17.87</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">440</TD>
+<TD class="right">19.74</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">441</TD>
+<TD class="right">21.01</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">442</TD>
+<TD class="right">22.23</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">443</TD>
+<TD class="right">22.62</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">444</TD>
+<TD class="right">23.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">445</TD>
+<TD class="right">24.88</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">446</TD>
+<TD class="right">26.15</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">447</TD>
+<TD class="right">26.99</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">448</TD>
+<TD class="right">27.56</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">449</TD>
+<TD class="right">28.18</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">450</TD>
+<TD class="right">28.94</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">451</TD>
+<TD class="right">29.83</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">452</TD>
+<TD class="right">30.78</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">453</TD>
+<TD class="right">31.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">454</TD>
+<TD class="right">32.78</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">455</TD>
+<TD class="right">33.24</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">456</TD>
+<TD class="right">33.47</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">457</TD>
+<TD class="right">33.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">458</TD>
+<TD class="right">33.08</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">459</TD>
+<TD class="right">32.78</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">460</TD>
+<TD class="right">32.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">461</TD>
+<TD class="right">32.13</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">462</TD>
+<TD class="right">31.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">463</TD>
+<TD class="right">31.55</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">464</TD>
+<TD class="right">31.25</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">465</TD>
+<TD class="right">30.94</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">466</TD>
+<TD class="right">30.71</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">467</TD>
+<TD class="right">30.56</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">468</TD>
+<TD class="right">30.79</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">469</TD>
+<TD class="right">31.13</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">470</TD>
+<TD class="right">31.55</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">471</TD>
+<TD class="right">31.51</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">472</TD>
+<TD class="right">31.47</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">473</TD>
+<TD class="right">31.44</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">474</TD>
+<TD class="right">31.51</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">475</TD>
+<TD class="right">31.59</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">476</TD>
+<TD class="right">31.67</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">477</TD>
+<TD class="right">32.01</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">478</TD>
+<TD class="right">32.63</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">479</TD>
+<TD class="right">33.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">480</TD>
+<TD class="right">34.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">481</TD>
+<TD class="right">34.81</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">482</TD>
+<TD class="right">34.20</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">483</TD>
+<TD class="right">32.39</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">484</TD>
+<TD class="right">30.29</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">485</TD>
+<TD class="right">28.56</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">486</TD>
+<TD class="right">26.45</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">487</TD>
+<TD class="right">24.79</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">488</TD>
+<TD class="right">23.12</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">489</TD>
+<TD class="right">20.73</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">490</TD>
+<TD class="right">18.33</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">491</TD>
+<TD class="right">15.72</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">492</TD>
+<TD class="right">13.11</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">493</TD>
+<TD class="right">10.47</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">494</TD>
+<TD class="right">7.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">495</TD>
+<TD class="right">5.70</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">496</TD>
+<TD class="right">3.57</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">497</TD>
+<TD class="right">0.92</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">498</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">499</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">500</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">501</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">502</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">503</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">504</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">505</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">506</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">507</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">508</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">509</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">510</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">511</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">512</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">513</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">514</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">515</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">516</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">517</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">518</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">519</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">520</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">521</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">522</TD>
+<TD class="right">0.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">523</TD>
+<TD class="right">1.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">524</TD>
+<TD class="right">3.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">525</TD>
+<TD class="right">4.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">526</TD>
+<TD class="right">5.80</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">527</TD>
+<TD class="right">6.52</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">528</TD>
+<TD class="right">6.75</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">529</TD>
+<TD class="right">6.44</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">530</TD>
+<TD class="right">6.17</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">531</TD>
+<TD class="right">6.33</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">532</TD>
+<TD class="right">6.71</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">533</TD>
+<TD class="right">7.40</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">534</TD>
+<TD class="right">7.67</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">535</TD>
+<TD class="right">7.33</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">536</TD>
+<TD class="right">6.71</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">537</TD>
+<TD class="right">6.41</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">538</TD>
+<TD class="right">6.60</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">539</TD>
+<TD class="right">6.56</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">540</TD>
+<TD class="right">5.94</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">541</TD>
+<TD class="right">5.45</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">542</TD>
+<TD class="right">5.87</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">543</TD>
+<TD class="right">6.71</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">544</TD>
+<TD class="right">7.56</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">545</TD>
+<TD class="right">7.59</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">546</TD>
+<TD class="right">7.63</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">547</TD>
+<TD class="right">7.67</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">548</TD>
+<TD class="right">7.67</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">549</TD>
+<TD class="right">7.48</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">550</TD>
+<TD class="right">7.29</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">551</TD>
+<TD class="right">7.29</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">552</TD>
+<TD class="right">7.40</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">553</TD>
+<TD class="right">7.48</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">554</TD>
+<TD class="right">7.52</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">555</TD>
+<TD class="right">7.52</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">556</TD>
+<TD class="right">7.48</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">557</TD>
+<TD class="right">7.44</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">558</TD>
+<TD class="right">7.28</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">559</TD>
+<TD class="right">7.21</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">560</TD>
+<TD class="right">7.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">561</TD>
+<TD class="right">7.06</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">562</TD>
+<TD class="right">7.29</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">563</TD>
+<TD class="right">7.75</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">564</TD>
+<TD class="right">8.55</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">565</TD>
+<TD class="right">9.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">566</TD>
+<TD class="right">10.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">567</TD>
+<TD class="right">11.12</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">568</TD>
+<TD class="right">12.46</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">569</TD>
+<TD class="right">13.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">570</TD>
+<TD class="right">14.26</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">571</TD>
+<TD class="right">15.37</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">572</TD>
+<TD class="right">17.02</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">573</TD>
+<TD class="right">18.17</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">574</TD>
+<TD class="right">19.21</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">575</TD>
+<TD class="right">20.17</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">576</TD>
+<TD class="right">20.66</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">577</TD>
+<TD class="right">21.12</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">578</TD>
+<TD class="right">21.43</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">579</TD>
+<TD class="right">22.66</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">580</TD>
+<TD class="right">23.92</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">581</TD>
+<TD class="right">25.42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">582</TD>
+<TD class="right">25.53</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">583</TD>
+<TD class="right">26.68</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">584</TD>
+<TD class="right">28.14</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">585</TD>
+<TD class="right">30.06</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">586</TD>
+<TD class="right">30.94</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">587</TD>
+<TD class="right">31.63</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">588</TD>
+<TD class="right">32.36</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">589</TD>
+<TD class="right">33.24</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">590</TD>
+<TD class="right">33.66</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">591</TD>
+<TD class="right">34.12</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">592</TD>
+<TD class="right">35.92</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">593</TD>
+<TD class="right">37.72</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">594</TD>
+<TD class="right">39.26</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">595</TD>
+<TD class="right">39.45</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">596</TD>
+<TD class="right">39.83</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">597</TD>
+<TD class="right">40.18</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">598</TD>
+<TD class="right">40.48</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">599</TD>
+<TD class="right">40.75</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">600</TD>
+<TD class="right">41.02</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">601</TD>
+<TD class="right">41.36</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">602</TD>
+<TD class="right">41.79</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">603</TD>
+<TD class="right">42.40</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">604</TD>
+<TD class="right">42.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">605</TD>
+<TD class="right">43.05</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">606</TD>
+<TD class="right">43.09</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">607</TD>
+<TD class="right">43.24</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">608</TD>
+<TD class="right">43.59</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">609</TD>
+<TD class="right">44.01</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">610</TD>
+<TD class="right">44.35</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">611</TD>
+<TD class="right">44.55</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">612</TD>
+<TD class="right">44.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">613</TD>
+<TD class="right">45.05</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">614</TD>
+<TD class="right">45.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">615</TD>
+<TD class="right">45.58</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">616</TD>
+<TD class="right">46.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">617</TD>
+<TD class="right">46.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">618</TD>
+<TD class="right">46.54</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">619</TD>
+<TD class="right">46.61</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">620</TD>
+<TD class="right">46.92</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">621</TD>
+<TD class="right">47.19</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">622</TD>
+<TD class="right">47.46</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">623</TD>
+<TD class="right">47.54</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">624</TD>
+<TD class="right">47.54</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">625</TD>
+<TD class="right">47.54</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">626</TD>
+<TD class="right">47.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">627</TD>
+<TD class="right">47.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">628</TD>
+<TD class="right">47.50</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">629</TD>
+<TD class="right">47.31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">630</TD>
+<TD class="right">47.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">631</TD>
+<TD class="right">46.77</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">632</TD>
+<TD class="right">45.54</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">633</TD>
+<TD class="right">43.24</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">634</TD>
+<TD class="right">41.52</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">635</TD>
+<TD class="right">39.79</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">636</TD>
+<TD class="right">38.07</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">637</TD>
+<TD class="right">36.34</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">638</TD>
+<TD class="right">34.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">639</TD>
+<TD class="right">32.45</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">640</TD>
+<TD class="right">30.86</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">641</TD>
+<TD class="right">28.83</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">642</TD>
+<TD class="right">26.45</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">643</TD>
+<TD class="right">24.27</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">644</TD>
+<TD class="right">22.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">645</TD>
+<TD class="right">19.82</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">646</TD>
+<TD class="right">17.04</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">647</TD>
+<TD class="right">14.26</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">648</TD>
+<TD class="right">11.52</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">649</TD>
+<TD class="right">8.78</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">650</TD>
+<TD class="right">7.17</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">651</TD>
+<TD class="right">5.56</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">652</TD>
+<TD class="right">3.72</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">653</TD>
+<TD class="right">3.38</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">654</TD>
+<TD class="right">3.11</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">655</TD>
+<TD class="right">2.58</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">656</TD>
+<TD class="right">1.66</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">657</TD>
+<TD class="right">0.67</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">658</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">659</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">660</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">661</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">662</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">663</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">664</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">665</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">666</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">667</TD>
+<TD class="right">0.00</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single">668</TD>
+<TD class="right border-bottom-single">0.00</TD>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<CITA TYPE="N">[81 FR 74048, Oct. 25, 2016. Redesignated at 88 FR 4658, Jan. 24, 2023]
+</CITA>
+</DIV9>

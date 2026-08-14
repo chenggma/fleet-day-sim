@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="494" viewBox="0 0 860 494" font-family="system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<rect width="860" height="494" fill="#fcfcfb"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#0b0b0b">Tornado - grid energy (kWh/day), one-at-a-time</text>
+<text x="24" y="49" font-size="11.5" fill="#52514e">representative depot-only ev20 smart_baseline day - baseline 13775 kWh/day - all ranges ASSUMED-RANGE</text>
+<rect x="24" y="62" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="39" y="71" font-size="11" fill="#52514e">parameter at LOW end of range</text>
+<rect x="230" y="62" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="245" y="71" font-size="11" fill="#52514e">parameter at HIGH end of range</text>
+<line x1="250.0" y1="90.0" x2="250.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="250.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">11424</text>
+<line x1="380.0" y1="90.0" x2="380.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="380.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">12381</text>
+<line x1="510.0" y1="90.0" x2="510.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="510.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">13338</text>
+<line x1="640.0" y1="90.0" x2="640.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="640.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">14294</text>
+<line x1="770.0" y1="90.0" x2="770.0" y2="416.0" stroke="#e5e4e0" stroke-width="1"/>
+<text x="770.0" y="432.0" font-size="10.5" fill="#52514e" text-anchor="middle">15251</text>
+<text x="510.0" y="450.0" font-size="11" fill="#52514e" text-anchor="middle">grid energy (kWh/day)</text>
+<text x="238.0" y="114.0" font-size="12" fill="#0b0b0b" text-anchor="end">mass_kg</text>
+<text x="238.0" y="128.0" font-size="10" fill="#52514e" text-anchor="end">25000 .. 36000 kg</text>
+<path d="M569.40,105.00 h-287.54 a4.00,4.00 0 0 0 -4.00,4.00 v2.00 a4.00,4.00 0 0 0 4.00,4.00 h287.54 z" fill="#2a78d6"/>
+<path d="M569.40,117.00 h164.43 a4.00,4.00 0 0 1 4.00,4.00 v2.00 a4.00,4.00 0 0 1 -4.00,4.00 h-164.43 z" fill="#eb6834"/>
+<text x="272.9" y="113.5" font-size="10" fill="#52514e" text-anchor="end">11629</text>
+<text x="742.8" y="125.5" font-size="10" fill="#52514e" text-anchor="start">15014</text>
+<text x="238.0" y="154.0" font-size="12" fill="#0b0b0b" text-anchor="end">battery_kwh</text>
+<text x="238.0" y="168.0" font-size="10" fill="#52514e" text-anchor="end">400 .. 750 kWh</text>
+<path d="M569.40,145.00 h168.74 a4.00,4.00 0 0 1 4.00,4.00 v2.00 a4.00,4.00 0 0 1 -4.00,4.00 h-168.74 z" fill="#2a78d6"/>
+<path d="M569.40,157.00 h-145.27 a4.00,4.00 0 0 0 -4.00,4.00 v2.00 a4.00,4.00 0 0 0 4.00,4.00 h145.27 z" fill="#eb6834"/>
+<text x="747.1" y="153.5" font-size="10" fill="#52514e" text-anchor="start">15046</text>
+<text x="415.1" y="165.5" font-size="10" fill="#52514e" text-anchor="end">12676</text>
+<text x="238.0" y="194.0" font-size="12" fill="#0b0b0b" text-anchor="end">crr</text>
+<text x="238.0" y="208.0" font-size="10" fill="#52514e" text-anchor="end">0.0048 .. 0.0072 </text>
+<path d="M569.40,185.00 h-114.00 a4.00,4.00 0 0 0 -4.00,4.00 v2.00 a4.00,4.00 0 0 0 4.00,4.00 h114.00 z" fill="#2a78d6"/>
+<path d="M569.40,197.00 h131.31 a4.00,4.00 0 0 1 4.00,4.00 v2.00 a4.00,4.00 0 0 1 -4.00,4.00 h-131.31 z" fill="#eb6834"/>
+<text x="446.4" y="193.5" font-size="10" fill="#52514e" text-anchor="end">12906</text>
+<text x="709.7" y="205.5" font-size="10" fill="#52514e" text-anchor="start">14770</text>
+<text x="238.0" y="234.0" font-size="12" fill="#0b0b0b" text-anchor="end">drivetrain_eff</text>
+<text x="238.0" y="248.0" font-size="10" fill="#52514e" text-anchor="end">0.85 .. 0.95 </text>
+<path d="M569.40,225.00 h131.39 a4.00,4.00 0 0 1 4.00,4.00 v2.00 a4.00,4.00 0 0 1 -4.00,4.00 h-131.39 z" fill="#2a78d6"/>
+<path d="M569.40,237.00 h-87.40 a4.00,4.00 0 0 0 -4.00,4.00 v2.00 a4.00,4.00 0 0 0 4.00,4.00 h87.40 z" fill="#eb6834"/>
+<text x="709.8" y="233.5" font-size="10" fill="#52514e" text-anchor="start">14771</text>
+<text x="473.0" y="245.5" font-size="10" fill="#52514e" text-anchor="end">13102</text>
+<text x="238.0" y="274.0" font-size="12" fill="#0b0b0b" text-anchor="end">cd</text>
+<text x="238.0" y="288.0" font-size="10" fill="#52514e" text-anchor="end">0.51 .. 0.69 </text>
+<path d="M569.40,265.00 h-118.60 a4.00,4.00 0 0 0 -4.00,4.00 v2.00 a4.00,4.00 0 0 0 4.00,4.00 h118.60 z" fill="#2a78d6"/>
+<path d="M569.40,277.00 h96.68 a4.00,4.00 0 0 1 4.00,4.00 v2.00 a4.00,4.00 0 0 1 -4.00,4.00 h-96.68 z" fill="#eb6834"/>
+<text x="441.8" y="273.5" font-size="10" fill="#52514e" text-anchor="end">12873</text>
+<text x="675.1" y="285.5" font-size="10" fill="#52514e" text-anchor="start">14516</text>
+<text x="238.0" y="314.0" font-size="12" fill="#0b0b0b" text-anchor="end">charger_eff</text>
+<text x="238.0" y="328.0" font-size="10" fill="#52514e" text-anchor="end">0.85 .. 0.95 </text>
+<path d="M569.40,305.00 h106.11 a4.00,4.00 0 0 1 4.00,4.00 v2.00 a4.00,4.00 0 0 1 -4.00,4.00 h-106.11 z" fill="#2a78d6"/>
+<path d="M569.40,317.00 h-94.52 a4.00,4.00 0 0 0 -4.00,4.00 v2.00 a4.00,4.00 0 0 0 4.00,4.00 h94.52 z" fill="#eb6834"/>
+<text x="684.5" y="313.5" font-size="10" fill="#52514e" text-anchor="start">14585</text>
+<text x="465.9" y="325.5" font-size="10" fill="#52514e" text-anchor="end">13050</text>
+<text x="238.0" y="354.0" font-size="12" fill="#0b0b0b" text-anchor="end">regen_eff</text>
+<text x="238.0" y="368.0" font-size="10" fill="#52514e" text-anchor="end">0.3 .. 0.75 </text>
+<path d="M569.40,345.00 h143.59 a4.00,4.00 0 0 1 4.00,4.00 v2.00 a4.00,4.00 0 0 1 -4.00,4.00 h-143.59 z" fill="#2a78d6"/>
+<path d="M569.40,357.00 h-48.49 a4.00,4.00 0 0 0 -4.00,4.00 v2.00 a4.00,4.00 0 0 0 4.00,4.00 h48.49 z" fill="#eb6834"/>
+<text x="722.0" y="353.5" font-size="10" fill="#52514e" text-anchor="start">14861</text>
+<text x="511.9" y="365.5" font-size="10" fill="#52514e" text-anchor="end">13388</text>
+<text x="238.0" y="394.0" font-size="12" fill="#0b0b0b" text-anchor="end">plug_kw</text>
+<text x="238.0" y="408.0" font-size="10" fill="#52514e" text-anchor="end">150 .. 350 kW</text>
+<text x="574.4" y="393.5" font-size="10" fill="#52514e" text-anchor="start">13775</text>
+<text x="564.4" y="405.5" font-size="10" fill="#52514e" text-anchor="end">13774</text>
+<line x1="569.4" y1="90.0" x2="569.4" y2="416.0" stroke="#52514e" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="569.4" y="84.0" font-size="10.5" fill="#52514e" text-anchor="middle">baseline 13775</text>
+<text x="24" y="472.0" font-size="10.5" fill="#52514e">bsfc_g_per_kwh (190..230) swept on the DIESEL day (depot-only ev00): 0 -&gt; 0 kWh/day around baseline 0 - separate axis, see tornado.csv</text>
+</svg>

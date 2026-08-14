@@ -1,0 +1,25 @@
+# tornado.csv - one-at-a-time sensitivity, representative depot-only smart_baseline day
+# All ranges are ASSUMED-RANGE (documented plausible bounds, not measured distributions):
+#   ASSUMED-RANGE mass_kg: 25000 .. 36000 (baseline 32000 kg; EV gross mass)
+#   ASSUMED-RANGE crr: 0.0048 .. 0.0072 (baseline 0.006 -; rolling resistance; +-20% of preset)
+#   ASSUMED-RANGE cd: 0.51 .. 0.69 (baseline 0.6 -; aero drag coeff; +-15% of preset)
+#   ASSUMED-RANGE drivetrain_eff: 0.85 .. 0.95 (baseline 0.9 -; EV battery-to-wheel efficiency)
+#   ASSUMED-RANGE regen_eff: 0.3 .. 0.75 (baseline 0.6 -; regen wheel-to-battery efficiency)
+#   ASSUMED-RANGE charger_eff: 0.85 .. 0.95 (baseline 0.9 -; grid-to-battery charger efficiency)
+#   ASSUMED-RANGE plug_kw: 150 .. 350 (baseline 150 kW; depot plug power (baseline = scenario value))
+#   ASSUMED-RANGE battery_kwh: 400 .. 750 (baseline 565 kWh; EV pack size)
+#   ASSUMED-RANGE bsfc_g_per_kwh: 190 .. 230 (baseline 210 g/kWh; diesel BSFC (diesel day ev00 only))
+# metrics: completion_pct (%), cost_usd_day ($ energy+diesel/day), grid_kwh_day (grid-side kWh/day). swing = value(hi) - value(lo).
+# ev20-day rows sorted by |cost_usd_day_swing| descending; diesel-day (ev00) rows follow the separator below and are ranked only within-day (their baseline is a different day/axis).
+# NOTE plug_kw's excursion is one-sided: its baseline equals its low bound (150 kW), so cost_usd_day_lo == cost_usd_day_base and the swing is hi-vs-baseline, not a symmetric hi-lo like the other rows.
+param,unit,day,lo,baseline,hi,completion_pct_lo,completion_pct_base,completion_pct_hi,completion_pct_swing,cost_usd_day_lo,cost_usd_day_base,cost_usd_day_hi,cost_usd_day_swing,grid_kwh_day_lo,grid_kwh_day_base,grid_kwh_day_hi,grid_kwh_day_swing,note
+mass_kg,kg,depot_only_ev20,25000,32000,36000,100,100,100,0,2713.333755,3744.422418,4206.647045,1493.313291,11629.26987,13774.76042,15014.27204,3385.002173,EV gross mass
+battery_kwh,kWh,depot_only_ev20,400,565,750,100,100,100,0,3927.110008,3744.422418,3041.666742,-885.4432656,15046.0113,13774.76042,12676.28277,-2369.728527,EV pack size
+cd,-,depot_only_ev20,0.51,0.6,0.69,100,100,100,0,3287.634358,3744.422418,4065.603622,777.9692649,12872.52323,13774.76042,14515.68835,1643.165124,aero drag coeff; +-15% of preset
+crr,-,depot_only_ev20,0.0048,0.006,0.0072,100,100,100,0,3465.829119,3744.422418,4152.2105,686.3813807,12906.41758,13774.76042,14770.4888,1864.071219,rolling resistance; +-20% of preset
+charger_eff,-,depot_only_ev20,0.85,0.9,0.95,100,100,100,0,3964.682561,3744.422418,3547.347554,-417.3350064,14585.04045,13774.76042,13049.77303,-1535.267416,grid-to-battery charger efficiency
+drivetrain_eff,-,depot_only_ev20,0.85,0.9,0.95,100,100,100,0,4139.72862,3744.422418,3739.014597,-400.714023,14771.09998,13774.76042,13102.11807,-1668.981907,EV battery-to-wheel efficiency
+plug_kw,kW,depot_only_ev20,150,150,350,100,100,100,0,3744.422418,3744.422418,3358.411602,-386.0108161,13774.76042,13774.76042,13774.42102,-0.3394026352,depot plug power (baseline = scenario value)
+regen_eff,-,depot_only_ev20,0.3,0.6,0.75,100,100,100,0,4119.82676,3744.422418,3872.103114,-247.7236458,14860.86615,13774.76042,13388.47599,-1472.390161,regen wheel-to-battery efficiency
+# --- diesel-day (depot_only_ev00) rows below: swept around a different baseline; NOT rankable against the ev20 rows above ---
+bsfc_g_per_kwh,g/kWh,depot_only_ev00,190,210,230,100,100,100,0,5186.506481,5688.887358,6191.558191,1005.05171,0,0,0,0,diesel BSFC (diesel day ev00 only)
