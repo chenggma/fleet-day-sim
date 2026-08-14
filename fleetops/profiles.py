@@ -45,9 +45,15 @@ from roadload import CLASS8_DIESEL, CLASS8_EV, Cycle, simulate
 
 METERS_PER_MILE = 1609.344
 
-NORMALIZED_CYCLE_DIR = os.path.join(
+_PACKAGED_CYCLE_DIR = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "data", "cycles")
+_REPO_CYCLE_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
     "demos", "demo_b_fleetdna", "data", "normalized")
+# Packaged copy first (works for pip installs); repo demos tree as fallback.
+NORMALIZED_CYCLE_DIR = (
+    _PACKAGED_CYCLE_DIR if os.path.isdir(_PACKAGED_CYCLE_DIR) else _REPO_CYCLE_DIR
+)
 
 
 class ProfileLibrary:
