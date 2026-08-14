@@ -11,3 +11,6 @@ dependencies = []
 
 [tool.setuptools]
 packages = ["fleetops", "fleetops.uq", "roadload"]
+
+[tool.setuptools.package-data]
+fleetops = ["examples/representative/*.json"]
